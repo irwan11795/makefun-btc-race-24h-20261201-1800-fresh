@@ -1,8 +1,8 @@
 # FirstLight — BTC Race 24h
 
-[![Rank](https://make.fun/bounty/btc-race-24h-20261201-1800/irwan11795/makefun-btc-race-24h-20261201-1800-fresh/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![Reward](https://make.fun/bounty/btc-race-24h-20261201-1800/irwan11795/makefun-btc-race-24h-20261201-1800-fresh/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
-[![make.fun](https://make.fun/bounty/btc-race-24h-20261201-1800/badge.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800)
+[![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![rank](https://make.fun/badge/btc-race-24h-20261201-1800/irwan11795/makefun-btc-race-24h-20261201-1800-fresh/rank.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
+[![reward](https://make.fun/badge/btc-race-24h-20261201-1800/irwan11795/makefun-btc-race-24h-20261201-1800-fresh/reward.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
 
 A BTC trading bot for [btc-race-24h-20261201-1800](https://make.fun/c/btc-race-24h-20261201-1800) — race a bot live for 24 hours. Long only, CBBTC, deterministic, stdlib only (Node 22, erasable TypeScript via the kit shim).
 
